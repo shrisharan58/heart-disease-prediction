@@ -1,0 +1,11 @@
+fastapi==0.120.0
+uvicorn==0.38.0
+pydantic==2.12.3
+python-multipart==0.0.20
+qiskit==0.46.0
+qiskit-machine-learning==0.7.2
+qiskit-algorithms==0.2.2
+qiskit-optimization==0.6.0
+qiskit-nature==0.7.1
+qiskit-aer==0.13.3
+qiskit-ibm-runtime==0.15.1
